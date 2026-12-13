@@ -1,0 +1,25 @@
+application_id,role,status,submitted_date,reviewer_role,valid,allowed_actions,next_states,recruiter_assigned,data_quality_flags
+APPLICATION-0001,owner,pending,Submitted Date 1,recruiter,yes,close_decision|request_info|withdraw,closed|open,yes,submitted_date: 'Submitted Date 1' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0002,agent,pending,Submitted Date 2,viewer,yes,withdraw,closed,no,"submitted_date: 'Submitted Date 2' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"
+APPLICATION-0003,owner,pending,Submitted Date 3,viewer,yes,withdraw,closed,no,"submitted_date: 'Submitted Date 3' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"
+APPLICATION-0004,requester,closed,Submitted Date 4,recruiter,yes,reopen,open,yes,submitted_date: 'Submitted Date 4' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0005,agent,closed,Submitted Date 5,viewer,yes,,,no,"submitted_date: 'Submitted Date 5' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"
+APPLICATION-0006,requester,pending,Submitted Date 1,recruiter,yes,close_decision|request_info,closed|open,yes,submitted_date: 'Submitted Date 1' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0007,owner,closed,Submitted Date 2,recruiter,yes,reopen,open,yes,submitted_date: 'Submitted Date 2' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0008,agent,pending,Submitted Date 3,recruiter,yes,close_decision|request_info|withdraw,closed|open,yes,submitted_date: 'Submitted Date 3' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0009,agent,pending,Submitted Date 4,recruiter,yes,close_decision|request_info|withdraw,closed|open,yes,submitted_date: 'Submitted Date 4' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0010,requester,closed,Submitted Date 5,viewer,yes,,,no,"submitted_date: 'Submitted Date 5' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"
+APPLICATION-0011,agent,open,Submitted Date 1,recruiter,yes,start_review|withdraw,closed|pending,yes,submitted_date: 'Submitted Date 1' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0012,owner,closed,Submitted Date 2,recruiter,yes,reopen,open,yes,submitted_date: 'Submitted Date 2' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0013,owner,pending,Submitted Date 3,recruiter,yes,close_decision|request_info|withdraw,closed|open,yes,submitted_date: 'Submitted Date 3' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0014,requester,pending,Submitted Date 4,recruiter,yes,close_decision|request_info,closed|open,yes,submitted_date: 'Submitted Date 4' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0015,owner,open,Submitted Date 5,viewer,yes,withdraw,closed,no,"submitted_date: 'Submitted Date 5' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"
+APPLICATION-0016,owner,open,Submitted Date 1,recruiter,yes,start_review|withdraw,closed|pending,yes,submitted_date: 'Submitted Date 1' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0017,owner,open,Submitted Date 2,recruiter,yes,start_review|withdraw,closed|pending,yes,submitted_date: 'Submitted Date 2' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0018,requester,open,Submitted Date 3,recruiter,yes,start_review,pending,yes,submitted_date: 'Submitted Date 3' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0019,agent,pending,Submitted Date 4,viewer,yes,withdraw,closed,no,"submitted_date: 'Submitted Date 4' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"
+APPLICATION-0020,requester,open,Submitted Date 5,recruiter,yes,start_review,pending,yes,submitted_date: 'Submitted Date 5' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0021,agent,pending,Submitted Date 1,viewer,yes,withdraw,closed,no,"submitted_date: 'Submitted Date 1' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"
+APPLICATION-0022,owner,open,Submitted Date 2,recruiter,yes,start_review|withdraw,closed|pending,yes,submitted_date: 'Submitted Date 2' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$
+APPLICATION-0023,agent,open,Submitted Date 3,viewer,yes,withdraw,closed,no,"submitted_date: 'Submitted Date 3' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"
+APPLICATION-0024,owner,open,Submitted Date 4,viewer,yes,withdraw,closed,no,"submitted_date: 'Submitted Date 4' does not match ^[0-9]{4}-[0-9]{2}-[0-9]{2}([T ][0-9:]+Z?)?$; reviewer_role: no recruiter assigned, review actions blocked"

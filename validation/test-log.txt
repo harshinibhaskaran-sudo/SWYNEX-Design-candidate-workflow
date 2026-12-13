@@ -1,0 +1,59 @@
+[T01] Normal input: recruiter closes pending APPLICATION-0001
+  expected: ALLOWED: ok (pending->closed)
+  observed: ALLOWED: ok (pending->closed)
+  result  : PASS
+
+[T02] Missing or empty input: header-only CSV
+  expected: REJECTED: no data rows in input
+  observed: REJECTED: no data rows in input
+  result  : PASS
+
+[T03] Constraint violation: viewer (read-only) tries close_decision on APPLICATION-0002
+  expected: DENIED: role_not_permitted
+  observed: DENIED: role_not_permitted
+  result  : PASS
+
+[T04] Invalid transition: start_review on closed APPLICATION-0004
+  expected: DENIED: invalid_from_state
+  observed: DENIED: invalid_from_state
+  result  : PASS
+
+[T05] Wrong party: agent withdraws APPLICATION-0001 (party is owner)
+  expected: DENIED: actor_not_assigned
+  observed: DENIED: actor_not_assigned
+  result  : PASS
+
+[T06] No recruiter assigned: recruiter acts on APPLICATION-0021 (reviewer_role=viewer)
+  expected: DENIED: actor_not_assigned
+  observed: DENIED: actor_not_assigned
+  result  : PASS
+
+[T07] Owner withdraws own open APPLICATION-0016
+  expected: ALLOWED: ok (open->closed)
+  observed: ALLOWED: ok (open->closed)
+  result  : PASS
+
+[T08] Missing field: status is empty
+  expected: INVALID: status: missing or empty
+  observed: INVALID: status: missing or empty
+  result  : PASS
+
+[T09] Unknown status value 'archived'
+  expected: INVALID: status not in allowed list
+  observed: INVALID: status not in allowed list
+  result  : PASS
+
+[T10] Full practice file run (24 rows); original must stay unchanged
+  expected: records=24; errors=0; date_warnings=24; input_unchanged=True
+  observed: records=24; errors=0; date_warnings=24; input_unchanged=True
+  result  : PASS
+
+[T11] mock-input.json equals practice-data.csv
+  expected: identical=True; json_records=24; csv_records=24
+  observed: identical=True; json_records=24; csv_records=24
+  result  : PASS
+
+[T12] Actions and next states respect the roles assigned to each record
+  expected: read_only_actions=[]; read_only_next=[]; assigned_actions=['close_decision', 'request_info', 'withdraw']; assigned_next=['closed', 'open']
+  observed: read_only_actions=[]; read_only_next=[]; assigned_actions=['close_decision', 'request_info', 'withdraw']; assigned_next=['closed', 'open']
+  result  : PASS

@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> open: application received
+    open --> pending: start_review (recruiter)
+    pending --> open: request_info (recruiter)
+    pending --> closed: close_decision (recruiter)
+    open --> closed: withdraw (owner, agent)
+    pending --> closed: withdraw (owner, agent)
+    closed --> open: reopen (recruiter)

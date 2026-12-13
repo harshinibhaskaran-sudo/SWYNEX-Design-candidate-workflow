@@ -1,0 +1,9 @@
+DATA QUALITY REPORT (synthetic practice data)
+Input file        : input/practice-data.csv
+Records           : 24
+Records with errors   : 0
+Records with warnings : 24  (submitted_date is not ISO format; values left unchanged)
+No recruiter assigned : 9  (reviewer_role = viewer)
+Status counts     : {'pending': 10, 'closed': 5, 'open': 9}
+Role counts       : {'owner': 10, 'agent': 8, 'requester': 6}
+Reviewer counts   : {'recruiter': 15, 'viewer': 9}

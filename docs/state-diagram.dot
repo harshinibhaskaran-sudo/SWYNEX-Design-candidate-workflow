@@ -1,0 +1,10 @@
+digraph G {
+  rankdir=LR; node [shape=box, style="rounded,filled", fillcolor="#dbeafe", fontname="Helvetica"]; edge [fontname="Helvetica", fontsize=10];
+  start [shape=circle, label="", width=0.2, fillcolor=black];
+  start -> open [label="application received"];
+  open -> pending [label="start_review\n(recruiter)"];
+  pending -> open [label="request_info\n(recruiter)"];
+  pending -> closed [label="close_decision (recruiter)\nwithdraw (owner, agent)"];
+  open -> closed [label="withdraw\n(owner, agent)", color="#b45309", fontcolor="#b45309"];
+  closed -> open [label="reopen\n(recruiter)", color="#166534", fontcolor="#166534"];
+}
